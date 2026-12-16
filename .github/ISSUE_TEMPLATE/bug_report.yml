@@ -1,0 +1,52 @@
+name: Bug report
+description: Something in Wownote doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling us. Please look through the open issues first, in case someone has reported it already.
+        For a security problem, don't open an issue: follow SECURITY.md instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1. Open a note
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: Wownote version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Linux, Windows, macOS]
+    validations:
+      required: true
+  - type: input
+    id: system-version
+    attributes:
+      label: System version
+      placeholder: Ubuntu 26.04
+  - type: input
+    id: agent
+    attributes:
+      label: AI agent, if one was involved
+      placeholder: Claude Code
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or logs
+      description: Leave out anything private, such as passwords, keys or the text of your notes.
