@@ -1,52 +1,52 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/wownote-horizontal-on-dark.svg">
-    <img src=".github/assets/wownote-horizontal.svg" alt="Wownote" width="260">
-  </picture>
+  <img src=".github/assets/wownote-overview.webp" alt="Wownote: a workspace for notes, web pages and mini-apps, shared with your AI agent. Markdown notes, web pages, mini-apps, mind maps, boards, graph view, Git history and encrypted passwords. Talk to AI with clicks, not chat. Works with 17 AI agents." width="900">
 </p>
-
-<h3 align="center">A browser for the notes your AI agent writes</h3>
 
 <p align="center">
-  AI agents build web pages in seconds, with charts, animations, even small apps. But most notes apps are made for
-  plain text, and browsers aren't made for notes. Wownote solves both problems: it's a notes app that shows web pages,
-  with your AI agent beside them to change any part you pick.
+  <a href="https://github.com/Wownote/wownote/releases/latest"><b>Download for Windows, macOS and Linux</b></a>
 </p>
-
-<p align="center"><a href="https://github.com/Wownote/wownote/releases/latest"><b>Download the latest version</b></a></p>
 
 <p align="center">
-  <img src=".github/assets/wownote-demo.gif" alt="Wownote: asking for a note about the solar system, getting it as a web page that moves, then picking parts of another page for the agent to change" width="900">
+  <b>Free. No telemetry. Notes stay private on your device.</b>
 </p>
 
-## What Wownote does
+## How it works
 
-- **Describe a note, and an agent makes it.** Say in your own words what the note is for. Your AI agent writes it as
-  a web page in your notes folder, with nothing to copy out of a chat, and the page opens as soon as it's ready.
-- **Works with the AI agent you already use.** Wownote supports 17 AI agents, so you keep the agent and the account
-  you already have. Whichever you choose can build a page, and change it later when you ask in plain words.
-- **Built-in components save your agent tokens.** Wownote comes with 22 components, such as charts, timelines, tabs
-  and quizzes, and teaches your agent how to use them. The agent writes one short tag instead of the code behind a
-  chart, so a page takes fewer tokens and matches your Wownote theme.
-- **Point at what's wrong, and say how to fix it.** When a page is almost right, pick the blocks, an area or the
-  words that need work, and say what should change. Your agent gets exactly the parts you picked.
-- **Mind maps from an outline** (new). A mind map is a plain Markdown list. Change the text or the map, and
-  the other follows.
-- **Boards** (new). Put cards, flowchart shapes and whole notes on one canvas, and connect them with arrows.
-  Boards are .canvas files, which Obsidian opens too.
-- **Graph view** (new). See every note and every link between them, following your files as they change. Pick a few
-  notes there and send them to your agent with a message.
-- **A history of your notes with Git.** Wownote commits your changes for you, with the message already written, and
-  pushes them to GitHub or another server.
-- **Passwords and keys in your notes.** Wownote encrypts them inside the note, and only your passphrase opens them.
-  While they're locked, nothing on your computer can read them, your agent included.
+1. **Describe it.** Say in your own words what the note is for.
+2. **Your agent makes it.** A web page or a mini-app appears in your folder and opens as soon as it's ready.
+3. **Click to change it.** Point at a part, say what's wrong, and answer your agent's questions over the note.
+4. **Compare versions.** Ask for another version, and see the two side by side.
+
+<details>
+<summary><b>See it in motion</b></summary>
+<br>
+
+<p align="center">
+  <img src=".github/assets/wownote-demo.gif" alt="Wownote: a note about the solar system made by an AI agent; a button picked for the agent to change; a globe mini-app that keeps its pins in a file" width="900">
+</p>
+
+</details>
+
+## And it's still a notes app
+
+<table>
+  <tr><td nowrap><b>Markdown notes</b></td><td>Write in plain Markdown, with the preview beside it.</td></tr>
+  <tr><td nowrap><b>Web pages</b></td><td>Describe a page, and your agent writes it into your folder: charts, animations, anything the web can do.</td></tr>
+  <tr><td nowrap><b>Mini-apps</b></td><td>Trackers, planners and dashboards that save their data in your folder, once you allow it.</td></tr>
+  <tr><td nowrap><b>Mind maps</b></td><td>A mind map is a plain Markdown list. Change the text or the map, and the other follows.</td></tr>
+  <tr><td nowrap><b>Boards</b></td><td>Cards, flowchart shapes and whole notes on one canvas. Obsidian opens them too.</td></tr>
+  <tr><td nowrap><b>Graph view</b></td><td>Every note and every link between them, following your files as they change.</td></tr>
+  <tr><td nowrap><b>Git history</b></td><td>Wownote commits your changes for you, with the message already written, and pushes them.</td></tr>
+  <tr><td nowrap><b>Encrypted passwords</b></td><td>Encrypted inside the note. Only your passphrase opens them, and your agent can't read them while they're locked.</td></tr>
+</table>
 
 ## Your notes stay yours
 
 - There's no account and no telemetry: Wownote collects nothing about you or how you use it. Notes stay plain
   Markdown, HTML and .canvas files in your folder, and Obsidian can open the same folder.
-- A note's scripts run in a sandbox that keeps them away from your files and other programs. A note reaches no
-  network unless you allow hosts in Settings.
+- A note's scripts run in a sandbox that keeps them away from your other programs. A note reaches none of your files
+  until you turn that on in Settings and allow it for that note, and then only the files it asked for. You can take
+  that back at any time. It reaches no network unless you allow hosts in Settings.
 - Your agent sends your request, and the notes it reads, to its maker, as it would outside Wownote.
 
 ## Download
